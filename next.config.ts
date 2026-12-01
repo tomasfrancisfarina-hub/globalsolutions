@@ -29,6 +29,7 @@ const nextConfig: NextConfig = {
     ],
     "/[locale]/investments/samana": [
       "./dominicana-share/content/en.html",
+      "./dominicana-share/content/de.html",
     ],
   },
 

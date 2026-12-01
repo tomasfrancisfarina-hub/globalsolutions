@@ -6,6 +6,7 @@ HTML estático, fuera del home y de la navegación principal. Los assets solo se
 
 - ES: `/es/inversiones/samana`
 - EN: `/en/investments/samana`
+- DE: `/de/investments/samana`
 
 La versión con contraseña no se toca:
 

@@ -16,6 +16,7 @@ const LOCALES = new Set(["es", "en", "de"]);
 const REQUIRED_URLS = [
   "/es/inversiones/samana",
   "/en/investments/samana",
+  "/de/investments/samana",
   "/es/inversiones/republica-dominicana",
   "/en/investments/dominican-republic",
   "/es/divisions/real-estate-hospitality",
@@ -29,6 +30,7 @@ const REQUIRED_FILES = [
   "app/api/dominicana-share/unlock/route.ts",
   "dominicana-share/content/es.html",
   "dominicana-share/content/en.html",
+  "dominicana-share/content/de.html",
 ];
 
 const SKIP_DIRS = new Set(["node_modules", ".next", ".git"]);
@@ -117,7 +119,7 @@ function toAbsoluteUrls(pathOrUrl) {
     return [pathOrUrl];
   }
   if (pathOrUrl === "/inversiones/samana") return ["/es/inversiones/samana"];
-  if (pathOrUrl === "/investments/samana") return ["/en/investments/samana"];
+  if (pathOrUrl === "/investments/samana") return ["/en/investments/samana", "/de/investments/samana"];
   return [...LOCALES].map((locale) => `/${locale}${pathOrUrl}`);
 }
 

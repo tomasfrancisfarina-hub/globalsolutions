@@ -17,9 +17,18 @@ const COPY = {
     limited: "Too many attempts. Please wait a few minutes and try again.",
     generic: "Access could not be validated. Please try again.",
   },
+  de: {
+    title: "Privater Zugang",
+    body: "Diese Unterlagen enthalten vertrauliche Informationen. Geben Sie Ihr Passwort ein, um fortzufahren.",
+    passwordLabel: "Passwort",
+    submit: "Zugang",
+    error: "Das Passwort ist nicht korrekt.",
+    limited: "Zu viele Versuche. Bitte warten Sie einige Minuten und versuchen Sie es erneut.",
+    generic: "Der Zugang konnte nicht bestätigt werden. Bitte versuchen Sie es erneut.",
+  },
 } as const;
 
-export function samanaGateHtml(locale: "es" | "en"): string {
+export function samanaGateHtml(locale: "es" | "en" | "de"): string {
   const copy = COPY[locale];
   const payload = JSON.stringify(copy).replace(/</g, "\\u003c");
   return `<!doctype html>

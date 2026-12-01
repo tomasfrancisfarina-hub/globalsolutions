@@ -9,8 +9,8 @@ export async function GET(
   context: { params: Promise<{ locale: string }> },
 ) {
   const { locale } = await context.params;
-  if (locale !== "en") {
+  if (locale !== "en" && locale !== "de") {
     return new NextResponse("Not found", { status: 404 });
   }
-  return serveSamanaPage("en");
+  return serveSamanaPage(locale);
 }

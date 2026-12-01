@@ -12,7 +12,7 @@ const HEADERS = {
   "Referrer-Policy": "no-referrer",
 };
 
-export async function serveSamanaPage(locale: "es" | "en") {
+export async function serveSamanaPage(locale: "es" | "en" | "de") {
   const store = await cookies();
   if (!hasValidSamanaSessionFromCookie(store.get(SAMANA_COOKIE_NAME)?.value)) {
     return new NextResponse(samanaGateHtml(locale), { status: 200, headers: HEADERS });

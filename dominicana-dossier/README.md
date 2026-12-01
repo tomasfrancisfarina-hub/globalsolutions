@@ -11,6 +11,7 @@ Versión pública para intermediarios (sin contraseña, HTML estático):
 
 - ES: `/es/inversiones/samana`
 - EN: `/en/investments/samana`
+- DE: `/de/investments/samana`
 
 ## Variable de entorno
 

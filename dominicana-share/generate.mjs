@@ -72,6 +72,14 @@ const COPY = {
     notice:
       "This document is provided for information purposes only and does not constitute a public offering, investment recommendation, or financial or legal advice. All figures, valuations and projections must be verified through independent documentation before any decision is made.",
   },
+  de: {
+    title: "Hotelgelegenheit in Samaná — Informationsdossier",
+    description: "Informationsdossier zu einer Hotelgelegenheit in Samaná, Dominikanische Republik.",
+    closing:
+      "Für weitere Informationen wenden Sie sich bitte an die Person, die Ihnen dieses Dossier übermittelt hat.",
+    notice:
+      "Dieses Dokument dient ausschließlich Informationszwecken und stellt weder ein öffentliches Angebot noch eine Anlageempfehlung oder eine Finanz- oder Rechtsberatung dar. Alle Zahlen, Bewertungen und Projektionen sind vor jeder Entscheidung anhand unabhängiger Unterlagen zu prüfen.",
+  },
 };
 
 function closingHtml(locale) {
@@ -124,7 +132,7 @@ const BLOCKED = [
 
 mkdirSync(contentOut, { recursive: true });
 
-for (const locale of ["es", "en"]) {
+for (const locale of ["es", "en", "de"]) {
   const html = transform(locale);
   const hits = BLOCKED.filter((needle) => html.toLowerCase().includes(needle.toLowerCase()));
   if (hits.length) {
