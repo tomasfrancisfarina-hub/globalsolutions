@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function ImpressumPage() {
-  const { tradeName, owner, address } = siteConfig.legal;
+  const { tradeName, owner } = siteConfig.legal;
   const email = siteConfig.contact.email;
   const { phoneDisplay, whatsappUrl } = siteConfig.contact;
 
@@ -45,12 +45,6 @@ export default async function ImpressumPage() {
               {tradeName}
               <br />
               {owner}
-              <br />
-              {address.street}
-              <br />
-              {address.postalCode} {address.city}
-              <br />
-              {address.country}
             </p>
             <p className="mt-4">
               Einzelunternehmen / Kleinunternehmer
@@ -89,12 +83,6 @@ export default async function ImpressumPage() {
             </h2>
             <p className="mt-4">
               {owner}
-              <br />
-              {address.street}
-              <br />
-              {address.postalCode} {address.city}
-              <br />
-              {address.country}
             </p>
           </section>
 
