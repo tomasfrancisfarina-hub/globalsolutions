@@ -36,12 +36,6 @@ export const siteConfig = {
     tradeName: "Global Solutions Worldwide",
     owner: "Tomás Francisco Fariña",
     legalForm: "Einzelunternehmen",
-    address: {
-      street: "Bachstraße 145",
-      postalCode: "22083",
-      city: "Hamburg",
-      country: "Deutschland",
-    },
   },
   /** Organization schema data */
   organization: {

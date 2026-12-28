@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function DatenschutzPage() {
-  const { tradeName, owner, address } = siteConfig.legal;
+  const { tradeName, owner } = siteConfig.legal;
   const email = siteConfig.contact.email;
 
   return (
@@ -44,12 +44,6 @@ export default async function DatenschutzPage() {
               {tradeName}
               <br />
               {owner}
-              <br />
-              {address.street}
-              <br />
-              {address.postalCode} {address.city}
-              <br />
-              {address.country}
               <br />
               E-Mail:{" "}
               <a
